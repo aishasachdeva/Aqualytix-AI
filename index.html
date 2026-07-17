@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aqualytix AI</title>
+<link rel="icon" type="image/png" href="icon.png">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="phone">
+
+    <div class="top">
+
+        <h1>Aqualytix AI</h1>
+
+        <p>AI-Powered Water Quality Assessment</p>
+        <p class="tagline">
+Powered by AI Vision
+</p>
+
+    <label class="upload-box" for="imageInput">
+
+    <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+    <img id="preview" class="preview-image" style="display:none;">
+
+    <h3>Upload Water Sample</h3>
+
+    <p>Drop image here or click to browse</p>
+
+    <span>PNG • JPG • JPEG</span>
+
+</label>
+
+<input
+    type="file"
+    id="imageInput"
+    accept="image/*"
+    hidden>
+
+
+    <div id="loading" class="hidden">
+
+        <div class="loader"></div>
+
+        <h2>Aqualytix AI is Analysing...</h2>
+        <p>Detecting colour...
+Estimating pH...
+Generating AI recommendations...</p>
+
+    </div>
+
+    <div id="result" class="hidden">
+
+        <h2>AquaLytix Environmental Report</h2>
+
+<div class="card">
+
+    <h4>Classification</h4>
+
+    <p id="classification"></p>
+
+</div>
+
+<div class="card">
+
+    <h4>Estimated pH</h4>
+
+    <p id="ph"></p>
+
+</div>
+
+
+
+
+
+
+
+
+
+        <div class="card">
+    <h4>Water Quality</h4>
+    <p id="quality"></p>
+</div>
+
+<div class="card">
+    <h4>Possible Causes</h4>
+    <p id="causes"></p>
+</div>
+
+<div class="card">
+    <h4>Suitable For</h4>
+    <p id="usage"></p>
+</div>
+
+        <div class="card">
+
+            <h4>AI Interpretation</h4>
+
+            <p id="interpretation"></p>
+
+        </div>
+
+        <div class="card">
+
+            <h4>AI Recommendations</h4>
+
+            <p id="recommendation"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
